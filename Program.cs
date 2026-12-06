@@ -1,4 +1,4 @@
-// Modified by Antim Saha Mugdho - ICT272 Week 6
+// Modified by Antim Saha Mugdho - ICT272 Week 6 GitHub activity
 var builder = WebApplication.CreateBuilder(args);
 
 // Add MVC services (controllers and views) to the container.
@@ -17,7 +17,7 @@ if (!app.Environment.IsDevelopment())
 // Redirect all HTTP requests to HTTPS for security
 app.UseHttpsRedirection();
 app.UseRouting();
-
+// Enable authorization so only allowed users can access pages
 app.UseAuthorization();
 
 app.MapStaticAssets();
